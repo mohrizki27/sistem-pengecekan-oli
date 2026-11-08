@@ -1,0 +1,8 @@
+node_modules/
+.env
+backend/uploads/
+ml/dataset/
+ml/models/
+__pycache__/
+*.keras
+dist/
