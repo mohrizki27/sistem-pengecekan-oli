@@ -1,15 +1,21 @@
 <script setup>
-import { ref, onMounted } from "vue";
-import axios from "axios";
-
-const pesan = ref("Memuat...");
-
-onMounted(async () => {
-  const res = await axios.get("http://localhost:3000/api/halo");
-  pesan.value = res.data.pesan;
-});
+import { RouterLink, RouterView } from 'vue-router';
 </script>
 
 <template>
-  <h1>{{ pesan }}</h1>
+  <header class="topbar">
+    <div class="wrap bar">
+      <RouterLink to="/" class="brand">
+        <span class="brand-mark">K</span>
+        <span>Kahe Garasi <small>Cek Oli</small></span>
+      </RouterLink>
+      <nav>
+        <RouterLink to="/">Cek</RouterLink>
+        <RouterLink to="/riwayat">Riwayat</RouterLink>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <RouterView />
+  </main>
 </template>
