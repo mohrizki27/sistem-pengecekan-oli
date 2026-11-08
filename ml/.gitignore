@@ -1,0 +1,8 @@
+dataset_raw/
+dataset/
+models/
+reports/
+__pycache__/
+.venv/
+*.keras
+*.joblib
